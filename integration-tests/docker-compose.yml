@@ -13,7 +13,7 @@ services:
       - "log_statement=all"
 
   postgres-init:
-    image: flyway/flyway:13-alpine@sha256:ef32883316f12dcda481a649e526798a619f976a6d9447164776936d9b597107
+    image: flyway/flyway:13-alpine@sha256:9819eac7cd76af67bbd9342fc52cedc88d007f4e44f9a15eee7101ca4deb5475
     depends_on:
       - postgres
     restart: on-failure
@@ -44,7 +44,7 @@ services:
       - "--general-log-file=/var/log/mysql/general.log"
 
   mariadb-init:
-    image: flyway/flyway:13-alpine@sha256:ef32883316f12dcda481a649e526798a619f976a6d9447164776936d9b597107
+    image: flyway/flyway:13-alpine@sha256:9819eac7cd76af67bbd9342fc52cedc88d007f4e44f9a15eee7101ca4deb5475
     depends_on:
       - mariadb
     restart: on-failure
