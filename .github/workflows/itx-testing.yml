@@ -69,7 +69,7 @@ jobs:
 
       - uses: mozilla-actions/sccache-action@fc920bf0ec8de6ee65d409111f7ec508035751ba # v0.0.11
 
-      - uses: taiki-e/install-action@25b140e6695dfb697fa2c3fd8e6ac3e727abcb89 # cargo-llvm-cov
+      - uses: taiki-e/install-action@dd6a4e8c5a973dd00c4f8f778734cdb021383565 # cargo-llvm-cov
 
       - name: Set Rust caching env vars
         if: env.IS_COVERAGE_RUN == 'false'
