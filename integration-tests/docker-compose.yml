@@ -81,7 +81,7 @@ services:
       - sqs
 
   rabbitmq:
-    image: rabbitmq:4-management-alpine@sha256:b82b5bfd88d7ecf0c1a8d0b97db107427a88c8d2a15762eecb42157666aff754
+    image: rabbitmq:4-management-alpine@sha256:83234e1db7e689cc6cdc0bc1f2d05ca73262f172d5755964d02231332a996794
     restart: always
     ports:
       - "127.0.0.1:0:5672"
